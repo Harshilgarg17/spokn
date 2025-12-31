@@ -1,12 +1,37 @@
-# React + Vite
+# Spokn
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Spokn is a real-time web application developed as a college project to help users
+practice spoken languages and improve their accent through live interaction with
+other users.
 
-Currently, two official plugins are available:
+The platform focuses on interactive communication and provides an engaging
+environment for improving language fluency and pronunciation.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Features
+- Real-time interaction between users
+- Spoken language and accent practice
+- Clean and responsive user interface
+- Component-based React architecture
+- Fast development and build using Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+- Vite
+- React
+- JavaScript
+- CSS / Tailwind CSS
+- Web-based real-time interaction
+- Vercel / Netlify (Deployment)
+
+---
+
+## Project Structure
+- `src/` – Application source code
+- `components/` – Reusable UI components
+- `assets/` – Images and static files
+- `public/` – Public assets
+
+---
